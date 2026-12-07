@@ -1,0 +1,13 @@
+{
+  "title": "Code and results for: Enhancing Statistical Rigor in Differential Expression Analysis in RNA-seq Data Studies",
+  "upload_type": "software",
+  "description": "R code, result tables and figures for the MS project 'Enhancing Statistical Rigor in Differential Expression Analysis in RNA-seq Data Studies' (Oregon State University). DESeq2 is run on the true and on balanced-permuted condition labels, and the negative log10 raw p-values are used as Clipper's experimental and background measurements for FDR control. The pipeline is compared with DESeq2 alone and the Wilcoxon rank-sum test on GTEx v10 artery data (aorta vs. tibial) using a label-permutation check, semi-synthetic data and pure-null data at 10, 50 and 100 samples per group.",
+  "creators": [
+    { "name": "Barua, Sudipta", "affiliation": "Oregon State University" }
+  ],
+  "keywords": ["RNA-seq", "differential expression", "false discovery rate", "Clipper", "DESeq2", "Wilcoxon rank-sum test", "GTEx"],
+  "related_identifiers": [
+    { "identifier": "10.1186/s13059-021-02506-9", "relation": "references", "scheme": "doi" },
+    { "identifier": "10.1186/s13059-022-02648-4", "relation": "references", "scheme": "doi" }
+  ]
+}
