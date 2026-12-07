@@ -105,7 +105,7 @@ Script 02 saves each replicate to `rds/sim/` as soon as it finishes; if it is st
 
 All code was written by the author, Sudipta Barua, in 2025 with careful advising from Dr. Xinzhou Ge, following the research papers and code repositories referenced below (Ge et al., 2021; Li et al., 2022).
 
-Claude (Anthropic) was used in 2026 to add the code to this repository and to format the code files and documentation.
+Claude (Anthropic) was used in 2026 to help debug and revise the code, add it to this repository, and format the code files and documentation.
 
 ## References
 
