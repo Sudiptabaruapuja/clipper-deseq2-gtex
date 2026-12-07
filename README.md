@@ -1,9 +1,6 @@
 # DESeq2 + Clipper: FDR control for differential expression in population-scale RNA-seq
 
-Code and results for the MS project **"Enhancing Statistical Rigor in Differential Expression Analysis in RNA-seq Data Studies"** (Sudipta Barua, Oregon State University; advisor Dr. Xinzhou Ge). (2025)
-
-All codes and instructions had been done independetly by the author and with careful advising from Dr. Xinzhou Ge.
-Calude has been used to add the code to repository and formatting in year 2026.
+Code and results for the MS project **"Enhancing Statistical Rigor in Differential Expression Analysis in RNA-seq Data Studies"** (Sudipta Barua, Oregon State University, 2025; advisor Dr. Xinzhou Ge).
 
 DESeq2 is run twice on the same samples, once with the true condition labels and once after a balanced permutation of the labels. The negative log10 raw p-values from the two runs are used as Clipper's experimental and background measurements (Ge et al., 2021), and Clipper's Barber–Candès threshold replaces the Benjamini–Hochberg step. The pipeline is compared with DESeq2 alone and with the Wilcoxon rank-sum test on GTEx artery data (aorta vs. tibial), following the evaluation design of Li et al. (2022): a label-permutation check on real data, semi-synthetic data with known DEGs, and pure-null data, at 10, 50 and 100 samples per group with 20 replicates each.
 
@@ -103,6 +100,12 @@ Script 02 saves each replicate to `rds/sim/` as soon as it finishes; if it is st
 | 100 | DESeq2 | 0.960 | 0.149 | 95% |
 | 100 | DESeq2+Clipper | 0.919 | 0.051 | 5% |
 | 100 | Wilcoxon | 0.977 | 0.045 | 0% |
+
+## Authorship and use of AI tools
+
+All code was written by the author, Sudipta Barua, in 2025 with careful advising from Dr. Xinzhou Ge, following the research papers and code repositories referenced below (Ge et al., 2021; Li et al., 2022).
+
+Claude (Anthropic) was used in 2026 to add the code to this repository and to format the code files and documentation.
 
 ## References
 
