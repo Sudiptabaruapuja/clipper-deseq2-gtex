@@ -1,0 +1,10 @@
+"n","Method","Mean_FalsePos","SD_FalsePos","Max_FalsePos","Empirical_FDR_pct"
+10,"DESeq2",6.15,13.9218684468943,62,65
+10,"DESeq2+Clipper",0,0,0,0
+10,"Wilcoxon",0,0,0,0
+50,"DESeq2",35.9,97.0121533352231,433,85
+50,"DESeq2+Clipper",0,0,0,0
+50,"Wilcoxon",0,0,0,0
+100,"DESeq2",33.2,70.9333267378971,290,95
+100,"DESeq2+Clipper",2,8.94427190999916,40,5
+100,"Wilcoxon",0,0,0,0

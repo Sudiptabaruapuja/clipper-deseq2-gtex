@@ -1,0 +1,85 @@
+2026-12-07 03:19 | S4 genes: nonzero-var=54692 filterByExpr=20833 | pools aorta=472 tibial=691 
+2026-12-07 03:19 | S5 DESeq2 real: DEGs(q<0.05)=14789 NA p-values=0 
+2026-12-07 03:19 | Saved §1-5 
+2026-12-07 03:22 | S5 betaConv: all 20833 genes converged; 266 genes Cook's-outlier refit; warnings = SnowParam serialization only 
+2026-12-07 03:26 | S7 DESeq2 on balanced label permutation (seed 3000): false DEGs(q<0.05)=29 NA p-values=0 nonconverged=0 
+2026-12-07 03:38 | S8 DESeq2+Clipper real: DEGs(q=0.05)=16395 | package==own at all q: TRUE 
+2026-12-07 03:42 | S8b Clipper on permuted data (exp=perm seed 3000, back=perm seed 3001): false DEGs(q=0.05)=0 
+2026-12-07 03:47 | S9 Wilcoxon real: DEGs(q=0.05)=14544 | permuted (seed 3000 labels): false DEGs=0 
+2026-12-07 03:55 | S10 true_degs (DESeq2 & Wilcoxon, FDR 1e-6) = 6889 | 30% per replicate = 2067 
+2026-12-07 03:58 | S11 generate_synthetic test (n=10/group, seed 1000): 2067 true DEGs; median |log2 diff| true=0.48 non-DEG=0.23 
+2026-12-07 04:44 | S12-15 n=10 rep=01 3.4 min | FDP/pow q=.05: DESeq2 0.180/0.243, Clipper 0.041/0.124, Wilcoxon 0.056/0.122 | null calls: DESeq2 13, Clipper 0, Wilcoxon 0 
+2026-12-07 05:06 | S12-15 n=10 rep=02 3.2 min | FDP/pow q=.05: DESeq2 0.177/0.265, Clipper 0.040/0.117, Wilcoxon 0.048/0.106 | null calls: DESeq2 5, Clipper 0, Wilcoxon 0 
+2026-12-07 05:08 | S12-15 n=10 rep=03 2.4 min | FDP/pow q=.05: DESeq2 0.171/0.259, Clipper 0.049/0.140, Wilcoxon 0.023/0.104 | null calls: DESeq2 1, Clipper 0, Wilcoxon 0 
+2026-12-07 05:11 | S12-15 n=10 rep=04 2.4 min | FDP/pow q=.05: DESeq2 0.167/0.260, Clipper 0.079/0.191, Wilcoxon 0.052/0.141 | null calls: DESeq2 0, Clipper 0, Wilcoxon 0 
+2026-12-07 05:14 | S12-15 n=10 rep=05 3.3 min | FDP/pow q=.05: DESeq2 0.188/0.193, Clipper 0.065/0.119, Wilcoxon 0.034/0.082 | null calls: DESeq2 8, Clipper 0, Wilcoxon 0 
+2026-12-07 05:16 | S12-15 n=10 rep=06 2.1 min | FDP/pow q=.05: DESeq2 0.221/0.191, Clipper 0.069/0.085, Wilcoxon 0.049/0.066 | null calls: DESeq2 0, Clipper 0, Wilcoxon 0 
+2026-12-07 05:18 | S12-15 n=10 rep=07 2.4 min | FDP/pow q=.05: DESeq2 0.157/0.324, Clipper 0.066/0.211, Wilcoxon 0.041/0.168 | null calls: DESeq2 2, Clipper 0, Wilcoxon 0 
+2026-12-07 05:21 | S12-15 n=10 rep=08 2.6 min | FDP/pow q=.05: DESeq2 0.164/0.478, Clipper 0.039/0.263, Wilcoxon 0.055/0.224 | null calls: DESeq2 2, Clipper 0, Wilcoxon 0 
+2026-12-07 05:23 | ERROR n=10 rep=9 try 1: error in evaluating the argument 'args' in selecting a method for function 'do.call': error writing to connection 
+2026-12-07 05:27 | S12-15 n=10 rep=09 4.1 min | FDP/pow q=.05: DESeq2 0.168/0.250, Clipper 0.038/0.159, Wilcoxon 0.018/0.131 | null calls: DESeq2 0, Clipper 0, Wilcoxon 0 
+2026-12-07 05:30 | S12-15 n=10 rep=10 2.6 min | FDP/pow q=.05: DESeq2 0.192/0.206, Clipper 0.020/0.097, Wilcoxon 0.035/0.107 | null calls: DESeq2 2, Clipper 0, Wilcoxon 0 
+2026-12-07 05:32 | S12-15 n=10 rep=11 2.4 min | FDP/pow q=.05: DESeq2 0.149/0.319, Clipper 0.034/0.179, Wilcoxon 0.037/0.165 | null calls: DESeq2 3, Clipper 0, Wilcoxon 0 
+2026-12-07 05:35 | S12-15 n=10 rep=12 2.8 min | FDP/pow q=.05: DESeq2 0.201/0.252, Clipper 0.061/0.149, Wilcoxon 0.040/0.117 | null calls: DESeq2 62, Clipper 0, Wilcoxon 0 
+2026-12-07 05:38 | S12-15 n=10 rep=13 2.9 min | FDP/pow q=.05: DESeq2 0.125/0.419, Clipper 0.060/0.286, Wilcoxon 0.042/0.234 | null calls: DESeq2 0, Clipper 0, Wilcoxon 0 
+2026-12-07 05:41 | S12-15 n=10 rep=14 2.6 min | FDP/pow q=.05: DESeq2 0.182/0.320, Clipper 0.057/0.192, Wilcoxon 0.048/0.143 | null calls: DESeq2 0, Clipper 0, Wilcoxon 0 
+2026-12-07 05:45 | S12-15 n=10 rep=15 4.0 min | FDP/pow q=.05: DESeq2 0.183/0.284, Clipper 0.062/0.168, Wilcoxon 0.039/0.154 | null calls: DESeq2 4, Clipper 0, Wilcoxon 0 
+2026-12-07 05:47 | S12-15 n=10 rep=16 2.0 min | FDP/pow q=.05: DESeq2 0.193/0.314, Clipper 0.056/0.180, Wilcoxon 0.049/0.151 | null calls: DESeq2 3, Clipper 0, Wilcoxon 0 
+2026-12-07 05:49 | S12-15 n=10 rep=17 2.5 min | FDP/pow q=.05: DESeq2 0.153/0.443, Clipper 0.068/0.329, Wilcoxon 0.036/0.323 | null calls: DESeq2 1, Clipper 0, Wilcoxon 0 
+2026-12-07 05:51 | S12-15 n=10 rep=18 2.3 min | FDP/pow q=.05: DESeq2 0.195/0.288, Clipper 0.068/0.167, Wilcoxon 0.055/0.151 | null calls: DESeq2 0, Clipper 0, Wilcoxon 0 
+2026-12-07 05:54 | S12-15 n=10 rep=19 2.4 min | FDP/pow q=.05: DESeq2 0.228/0.159, Clipper 0.000/0.054, Wilcoxon 0.034/0.070 | null calls: DESeq2 0, Clipper 0, Wilcoxon 0 
+2026-12-07 05:57 | S12-15 n=10 rep=20 2.7 min | FDP/pow q=.05: DESeq2 0.201/0.260, Clipper 0.041/0.080, Wilcoxon 0.053/0.095 | null calls: DESeq2 17, Clipper 0, Wilcoxon 0 
+2026-12-07 06:03 | S12-15 n=50 rep=01 5.9 min | FDP/pow q=.05: DESeq2 0.119/0.878, Clipper 0.058/0.813, Wilcoxon 0.046/0.879 | null calls: DESeq2 1, Clipper 0, Wilcoxon 0 
+2026-12-07 06:08 | S12-15 n=50 rep=02 5.5 min | FDP/pow q=.05: DESeq2 0.124/0.927, Clipper 0.034/0.839, Wilcoxon 0.037/0.914 | null calls: DESeq2 22, Clipper 0, Wilcoxon 0 
+2026-12-07 06:14 | S12-15 n=50 rep=03 6.0 min | FDP/pow q=.05: DESeq2 0.116/0.890, Clipper 0.063/0.838, Wilcoxon 0.048/0.889 | null calls: DESeq2 89, Clipper 0, Wilcoxon 0 
+2026-12-07 06:20 | S12-15 n=50 rep=04 6.2 min | FDP/pow q=.05: DESeq2 0.155/0.834, Clipper 0.051/0.687, Wilcoxon 0.049/0.845 | null calls: DESeq2 0, Clipper 0, Wilcoxon 0 
+2026-12-07 06:26 | S12-15 n=50 rep=05 5.8 min | FDP/pow q=.05: DESeq2 0.255/0.831, Clipper 0.053/0.688, Wilcoxon 0.045/0.883 | null calls: DESeq2 433, Clipper 0, Wilcoxon 0 
+2026-12-07 06:33 | S12-15 n=50 rep=06 6.4 min | FDP/pow q=.05: DESeq2 0.120/0.904, Clipper 0.047/0.841, Wilcoxon 0.047/0.907 | null calls: DESeq2 85, Clipper 0, Wilcoxon 0 
+2026-12-07 06:38 | S12-15 n=50 rep=07 5.1 min | FDP/pow q=.05: DESeq2 0.114/0.911, Clipper 0.057/0.842, Wilcoxon 0.042/0.903 | null calls: DESeq2 1, Clipper 0, Wilcoxon 0 
+2026-12-07 06:43 | S12-15 n=50 rep=08 5.0 min | FDP/pow q=.05: DESeq2 0.128/0.863, Clipper 0.055/0.783, Wilcoxon 0.036/0.860 | null calls: DESeq2 30, Clipper 0, Wilcoxon 0 
+2026-12-07 06:48 | S12-15 n=50 rep=09 4.9 min | FDP/pow q=.05: DESeq2 0.151/0.761, Clipper 0.070/0.673, Wilcoxon 0.044/0.808 | null calls: DESeq2 3, Clipper 0, Wilcoxon 0 
+2026-12-07 06:53 | S12-15 n=50 rep=10 4.9 min | FDP/pow q=.05: DESeq2 0.125/0.895, Clipper 0.042/0.767, Wilcoxon 0.038/0.907 | null calls: DESeq2 18, Clipper 0, Wilcoxon 0 
+2026-12-07 06:58 | S12-15 n=50 rep=11 5.3 min | FDP/pow q=.05: DESeq2 0.129/0.786, Clipper 0.048/0.667, Wilcoxon 0.038/0.818 | null calls: DESeq2 4, Clipper 0, Wilcoxon 0 
+2026-12-07 07:03 | S12-15 n=50 rep=12 5.0 min | FDP/pow q=.05: DESeq2 0.143/0.933, Clipper 0.043/0.857, Wilcoxon 0.031/0.896 | null calls: DESeq2 11, Clipper 0, Wilcoxon 0 
+2026-12-07 07:08 | S12-15 n=50 rep=13 5.3 min | FDP/pow q=.05: DESeq2 0.122/0.909, Clipper 0.050/0.854, Wilcoxon 0.050/0.923 | null calls: DESeq2 5, Clipper 0, Wilcoxon 0 
+2026-12-07 07:14 | S12-15 n=50 rep=14 5.4 min | FDP/pow q=.05: DESeq2 0.112/0.929, Clipper 0.044/0.853, Wilcoxon 0.043/0.933 | null calls: DESeq2 1, Clipper 0, Wilcoxon 0 
+2026-12-07 07:19 | S12-15 n=50 rep=15 5.2 min | FDP/pow q=.05: DESeq2 0.152/0.739, Clipper 0.059/0.656, Wilcoxon 0.044/0.794 | null calls: DESeq2 7, Clipper 0, Wilcoxon 0 
+2026-12-07 07:24 | S12-15 n=50 rep=16 5.3 min | FDP/pow q=.05: DESeq2 0.115/0.920, Clipper 0.048/0.888, Wilcoxon 0.040/0.924 | null calls: DESeq2 1, Clipper 0, Wilcoxon 0 
+2026-12-07 07:30 | S12-15 n=50 rep=17 5.5 min | FDP/pow q=.05: DESeq2 0.167/0.733, Clipper 0.033/0.606, Wilcoxon 0.039/0.770 | null calls: DESeq2 0, Clipper 0, Wilcoxon 0 
+2026-12-07 07:35 | S12-15 n=50 rep=18 5.3 min | FDP/pow q=.05: DESeq2 0.243/0.792, Clipper 0.055/0.643, Wilcoxon 0.048/0.834 | null calls: DESeq2 4, Clipper 0, Wilcoxon 0 
+2026-12-07 07:39 | S12-15 n=50 rep=19 4.4 min | FDP/pow q=.05: DESeq2 0.252/0.738, Clipper 0.046/0.527, Wilcoxon 0.040/0.804 | null calls: DESeq2 0, Clipper 0, Wilcoxon 0 
+2026-12-07 07:45 | S12-15 n=50 rep=20 5.2 min | FDP/pow q=.05: DESeq2 0.137/0.815, Clipper 0.053/0.687, Wilcoxon 0.037/0.765 | null calls: DESeq2 3, Clipper 0, Wilcoxon 0 
+2026-12-07 07:53 | S12-15 n=100 rep=01 8.0 min | FDP/pow q=.05: DESeq2 0.213/0.934, Clipper 0.043/0.830, Wilcoxon 0.044/0.990 | null calls: DESeq2 17, Clipper 0, Wilcoxon 0 
+2026-12-07 08:01 | S12-15 n=100 rep=02 8.2 min | FDP/pow q=.05: DESeq2 0.155/0.961, Clipper 0.048/0.915, Wilcoxon 0.052/0.961 | null calls: DESeq2 14, Clipper 0, Wilcoxon 0 
+2026-12-07 08:07 | ERROR n=100 rep=3 try 1: error in evaluating the argument 'args' in selecting a method for function 'do.call': error writing to connection 
+2026-12-07 08:16 | S12-15 n=100 rep=03 8.8 min | FDP/pow q=.05: DESeq2 0.115/0.976, Clipper 0.050/0.905, Wilcoxon 0.042/0.989 | null calls: DESeq2 41, Clipper 0, Wilcoxon 0 
+2026-12-07 08:25 | S12-15 n=100 rep=04 8.1 min | FDP/pow q=.05: DESeq2 0.218/0.962, Clipper 0.045/0.929, Wilcoxon 0.037/0.994 | null calls: DESeq2 16, Clipper 0, Wilcoxon 0 
+2026-12-07 08:28 | ERROR n=100 rep=5 try 1: error in evaluating the argument 'args' in selecting a method for function 'do.call': error writing to connection 
+2026-12-07 08:39 | S12-15 n=100 rep=05 10.7 min | FDP/pow q=.05: DESeq2 0.123/0.920, Clipper 0.044/0.874, Wilcoxon 0.048/0.922 | null calls: DESeq2 15, Clipper 0, Wilcoxon 0 
+2026-12-07 08:46 | ERROR n=100 rep=6 try 1: error in evaluating the argument 'args' in selecting a method for function 'do.call': BiocParallel errors
+  0 remote errors, element index: 
+  4 unevaluated and other errors
+  first remote error:
+ 
+2026-12-07 08:52 | ERROR n=100 rep=6 try 2: error in evaluating the argument 'args' in selecting a method for function 'do.call': error writing to connection 
+2026-12-07 08:57 | S12-15 n=100 rep=06 4.6 min | FDP/pow q=.05: DESeq2 0.143/0.978, Clipper 0.060/0.960, Wilcoxon 0.045/0.990 | null calls: DESeq2 8, Clipper 0, Wilcoxon 0 
+2026-12-07 09:02 | S12-15 n=100 rep=07 4.8 min | FDP/pow q=.05: DESeq2 0.120/0.986, Clipper 0.057/0.969, Wilcoxon 0.050/0.987 | null calls: DESeq2 1, Clipper 0, Wilcoxon 0 
+2026-12-07 09:06 | S12-15 n=100 rep=08 4.8 min | FDP/pow q=.05: DESeq2 0.114/0.962, Clipper 0.050/0.946, Wilcoxon 0.040/0.986 | null calls: DESeq2 7, Clipper 0, Wilcoxon 0 
+2026-12-07 09:11 | S12-15 n=100 rep=09 4.9 min | FDP/pow q=.05: DESeq2 0.135/0.955, Clipper 0.038/0.916, Wilcoxon 0.034/0.964 | null calls: DESeq2 28, Clipper 0, Wilcoxon 0 
+2026-12-07 09:16 | S12-15 n=100 rep=10 5.0 min | FDP/pow q=.05: DESeq2 0.236/0.936, Clipper 0.064/0.868, Wilcoxon 0.046/0.987 | null calls: DESeq2 0, Clipper 0, Wilcoxon 0 
+2026-12-07 09:21 | S12-15 n=100 rep=11 4.8 min | FDP/pow q=.05: DESeq2 0.126/0.985, Clipper 0.058/0.969, Wilcoxon 0.038/0.989 | null calls: DESeq2 290, Clipper 0, Wilcoxon 0 
+2026-12-07 09:26 | S12-15 n=100 rep=12 4.8 min | FDP/pow q=.05: DESeq2 0.118/0.908, Clipper 0.054/0.884, Wilcoxon 0.047/0.951 | null calls: DESeq2 171, Clipper 40, Wilcoxon 0 
+2026-12-07 09:31 | S12-15 n=100 rep=13 5.0 min | FDP/pow q=.05: DESeq2 0.139/0.946, Clipper 0.064/0.906, Wilcoxon 0.042/0.962 | null calls: DESeq2 3, Clipper 0, Wilcoxon 0 
+2026-12-07 09:36 | S12-15 n=100 rep=14 4.6 min | FDP/pow q=.05: DESeq2 0.164/0.923, Clipper 0.070/0.823, Wilcoxon 0.051/0.943 | null calls: DESeq2 2, Clipper 0, Wilcoxon 0 
+2026-12-07 09:41 | S12-15 n=100 rep=15 4.9 min | FDP/pow q=.05: DESeq2 0.232/0.942, Clipper 0.047/0.880, Wilcoxon 0.048/0.986 | null calls: DESeq2 4, Clipper 0, Wilcoxon 0 
+2026-12-07 09:46 | S12-15 n=100 rep=16 4.9 min | FDP/pow q=.05: DESeq2 0.120/0.988, Clipper 0.049/0.977, Wilcoxon 0.045/0.984 | null calls: DESeq2 14, Clipper 0, Wilcoxon 0 
+2026-12-07 09:50 | S12-15 n=100 rep=17 4.9 min | FDP/pow q=.05: DESeq2 0.120/0.995, Clipper 0.046/0.970, Wilcoxon 0.042/0.993 | null calls: DESeq2 3, Clipper 0, Wilcoxon 0 
+2026-12-07 09:55 | S12-15 n=100 rep=18 4.9 min | FDP/pow q=.05: DESeq2 0.148/0.985, Clipper 0.052/0.950, Wilcoxon 0.056/0.993 | null calls: DESeq2 2, Clipper 0, Wilcoxon 0 
+2026-12-07 10:00 | S12-15 n=100 rep=19 4.9 min | FDP/pow q=.05: DESeq2 0.133/0.985, Clipper 0.047/0.965, Wilcoxon 0.052/0.993 | null calls: DESeq2 6, Clipper 0, Wilcoxon 0 
+2026-12-07 10:05 | S12-15 n=100 rep=20 5.0 min | FDP/pow q=.05: DESeq2 0.115/0.971, Clipper 0.041/0.940, Wilcoxon 0.034/0.971 | null calls: DESeq2 22, Clipper 0, Wilcoxon 0 
+2026-12-07 10:05 | S12-15 complete: 60 of 60 replicate files 
+2026-12-07 12:56 | S16 combined 60 replicates into 6 CSVs + 3 gene-level RDS 
+2026-12-07 12:56 | S16 combined 60 replicates into 6 CSVs + 3 gene-level RDS 
+2026-12-07 12:56 | S16 combined 60 replicates into 6 CSVs + 3 gene-level RDS 
+2026-12-07 13:14 | S17 figures (1A,1B,2L,2R,3A-F) and tables (1,2,3,S1) written 
+2026-12-07 13:26 | S17 figures (1A,1B,2L,2R,3A-F) and tables (1,2,3,S1,S2) written 

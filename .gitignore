@@ -1,0 +1,8 @@
+# raw GTEx data (download separately, see README)
+data/*.gct
+data/*.gct.gz
+# large intermediate R objects (recreated by the scripts)
+rds/
+.Rhistory
+.RData
+.Rproj.user/
