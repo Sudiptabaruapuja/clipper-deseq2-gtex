@@ -1,5 +1,7 @@
 # DESeq2 + Clipper: FDR control for differential expression in population-scale RNA-seq
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24938808.svg)](https://doi.org/10.5281/zenodo.24938808)
+
 Code and results for the MS project **"Enhancing Statistical Rigor in Differential Expression Analysis in RNA-seq Data Studies"** (Sudipta Barua, Oregon State University, 2025; advisor Dr. Xinzhou Ge).
 
 DESeq2 is run twice on the same samples, once with the true condition labels and once after a balanced permutation of the labels. The negative log10 raw p-values from the two runs are used as Clipper's experimental and background measurements (Ge et al., 2021), and Clipper's Barber–Candès threshold replaces the Benjamini–Hochberg step. The pipeline is compared with DESeq2 alone and with the Wilcoxon rank-sum test on GTEx artery data (aorta vs. tibial), following the evaluation design of Li et al. (2022): a label-permutation check on real data, semi-synthetic data with known DEGs, and pure-null data, at 10, 50 and 100 samples per group with 20 replicates each.
@@ -100,6 +102,10 @@ Script 02 saves each replicate to `rds/sim/` as soon as it finishes; if it is st
 | 100 | DESeq2 | 0.960 | 0.149 | 95% |
 | 100 | DESeq2+Clipper | 0.919 | 0.051 | 5% |
 | 100 | Wilcoxon | 0.977 | 0.045 | 0% |
+
+## How to cite
+
+Barua, S. (2026). Code and results for: Enhancing Statistical Rigor in Differential Expression Analysis in RNA-seq Data Studies (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24938808
 
 ## Authorship and use of AI tools
 

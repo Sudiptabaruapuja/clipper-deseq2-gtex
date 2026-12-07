@@ -5,6 +5,7 @@ authors:
   - family-names: Barua
     given-names: Sudipta
     affiliation: Oregon State University
+doi: 10.5281/zenodo.24938808
 repository-code: "https://github.com/Sudiptabaruapuja/clipper-deseq2-gtex"
 version: 1.0.0
 date-released: 2026-12-07
